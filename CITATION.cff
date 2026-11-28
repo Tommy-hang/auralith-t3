@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "灵曜 · Auralith for T3 Code (Desktop Native Optical Theme Suite)"
+message: "If you reference Auralith for T3 Code, please cite Tommy-hang and link to the sole official repository."
+type: software
+authors:
+  - alias: "Tommy-hang"
+repository-code: "https://github.com/Tommy-hang/auralith-t3"
+url: "https://github.com/Tommy-hang/auralith-t3"
+license: "NOASSERTION"
+version: "1.0.0"
+date-released: "2026-11-27"
+keywords:
+  - auralith
+  - t3-code
+  - desktop-theme
+  - optical-ui
+  - pixel-companions

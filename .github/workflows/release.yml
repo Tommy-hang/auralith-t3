@@ -1,0 +1,54 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    name: Build Official Auralith Release Artifacts & Publish
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build themes, wallpapers, verify & package release artifacts
+        shell: pwsh
+        run: |
+          npm run build
+          npm run verify
+          npm run build:installer
+
+      - name: Smoke-test compiled Windows installer
+        shell: pwsh
+        run: |
+          $tmp = Join-Path $env:TEMP ("al-rel-" + [guid]::NewGuid().ToString("N"))
+          $exe = Join-Path (Get-Location) "dist\auralith-t3-installer.exe"
+          Start-Process -FilePath $exe -ArgumentList "/silent","/dir=$tmp" -Wait
+          $installed = (Get-ChildItem $tmp | Measure-Object).Count
+          if ($installed -lt 12) { throw "Expected >= 12 installed files, got $installed" }
+          Start-Process -FilePath $exe -ArgumentList "/silent","/uninstall","/dir=$tmp" -Wait
+          $remaining = (Get-ChildItem $tmp | Measure-Object).Count
+          Remove-Item -Recurse -Force $tmp
+          if ($remaining -ne 0) { throw "Expected 0 remaining files after uninstall, got $remaining" }
+
+      - name: Publish Official GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            dist/auralith-t3-installer.exe
+            dist/auralith-t3-themes.zip
+            dist/SHA256SUMS.txt

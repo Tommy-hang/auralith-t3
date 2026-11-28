@@ -1,0 +1,39 @@
+{
+  "name": "auralith-t3",
+  "version": "1.0.0",
+  "description": "灵曜 · Auralith for T3 Code — Zero-JS native optical theme suite by Tommy-hang: 6 dual-appearance palettes, 360° dynamic aura border, procedural character-matrix backgrounds & 64-frame original pixel companions",
+  "author": "Tommy-hang",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://github.com/Tommy-hang/auralith-t3#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tommy-hang/auralith-t3.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Tommy-hang/auralith-t3/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node src/build-themes.mjs && node src/generate-backgrounds.mjs",
+    "build:themes": "node src/build-themes.mjs",
+    "build:bg": "node src/generate-backgrounds.mjs",
+    "build:gif": "node src/generate-companions-gif.mjs",
+    "build:assets": "node src/generate-companions-gif.mjs && node src/generate-readme-assets.mjs",
+    "build:installer": "node scripts/build-installer.mjs",
+    "release:pack": "npm run build && npm run verify && npm run build:installer",
+    "install:themes": "node scripts/install.mjs",
+    "uninstall:themes": "node scripts/install.mjs --uninstall",
+    "status": "node scripts/install.mjs --status",
+    "verify": "node scripts/verify.mjs"
+  },
+  "keywords": [
+    "auralith",
+    "t3-code",
+    "t3code",
+    "theme",
+    "dark-theme",
+    "light-theme",
+    "optical-ui",
+    "pixel-companions"
+  ]
+}

@@ -1,0 +1,95 @@
+﻿Auralith Source-Available Non-Commercial License v1.0
+(灵曜 · Auralith 源码可见 · 非商业防倒卖许可协议 v1.0)
+
+Copyright (C) 2026 Tommy-hang (https://github.com/Tommy-hang/auralith-t3)
+All Rights Reserved.
+
+================================================================================
+ENGLISH TERMS
+================================================================================
+
+1. Ownership & Sole Official Publisher
+   This software, including its theme generators, declarative JSON themes, CSS
+   layers, procedural wallpapers, installer source code, compiled installers,
+   icons, visual assets, pixel companion designs ("Oujingjing / 偶鲸鲸",
+   "Xiaoke / 小克", "Hajimi / 哈吉米", "Starry Dragon / 星星龙"), and
+   documentation ("the Work"), is the original intellectual property of
+   Tommy-hang ("the Author").
+   Tommy-hang is the SOLE official publisher of Auralith (灵曜).
+
+2. Permitted Uses (Free Personal & Educational Use)
+   Subject to full compliance with this License, the Author grants you a
+   non-exclusive, revocable, non-transferable, royalty-free license to:
+   (a) View, clone, and audit the source code publicly for transparency,
+       security verification, and personal learning;
+   (b) Download, install, and use official releases of the Work distributed by
+       the Author for personal, non-commercial use;
+   (c) Modify a local copy strictly for your own private, personal,
+       non-commercial use on your own devices, without distributing copies to
+       any third party.
+
+3. Strictly Prohibited Uses (Anti-Resale & Anti-Republishing)
+   Without prior explicit written commercial license from the Author, you may
+   NOT:
+   (a) Commercial Use & Resale: Sell, resell, rent, lease, sublicense, bundle
+       for payment, offer paid installation/proxy services, place behind a
+       paywall, or otherwise monetize the Work or any derivative thereof (on
+       Taobao, Xianyu, Pinduoduo, e-commerce platforms, paid groups, SaaS, or
+       any other commercial channel);
+   (b) Unauthorized Publishing & Redistribution: Repackage, re-upload, mirror,
+       or publish the Work (modified or unmodified) to third-party theme
+       markets, software download portals, installer aggregators, or public
+       cloud-drive links;
+   (c) Notice & Brand Tampering: Remove, hide, or alter any copyright notice,
+       official free-release notice, license file, or author attribution of
+       Tommy-hang, nor impersonate the Author or use the "Auralith / 灵曜"
+       name or logo to promote unauthorized distributions.
+
+4. Termination
+   Any violation of Section 3 automatically and immediately terminates all
+   rights granted under this License. The Author reserves all legal remedies
+   including DMCA / copyright takedowns and civil claims.
+
+5. Disclaimer of Warranty & Limitation of Liability
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+   OTHER LIABILITY ARISING FROM THE USE OF THE WORK.
+
+================================================================================
+简体中文条款（与英文条款具有同等约束力）
+================================================================================
+
+1. 著作权归属与唯一官方发布权
+   本软件（灵曜 · Auralith T3 Code 桌面端原生光学主题套件）的全部源代码、主题文件、
+   CSS 光学样式、程序化壁纸、桌面安装器源码与可执行文件、图标、界面素材、像素伙伴
+   原创角色（偶鲸鲸、小克、哈吉米、星星龙）及文档（统称“本作品”）均由 Tommy-hang
+   （“作者”）独立创作并享有完整知识产权。
+   Tommy-hang 为灵曜 · Auralith 的唯一官方发布者。
+
+2. 允许的使用范围（免费开源引流与个人非商业使用）
+   在严格遵守本协议的前提下，作者授予您非独占、可撤销、不可转让、免费的许可：
+   (a) 公开查阅、审计本作品源码，以验证零 JS、零风险与纯本地承诺，或用于个人学习；
+   (b) 从作者唯一官方渠道（GitHub Releases）免费下载并用于个人非商业用途；
+   (c) 仅限在您本人设备上为个人非商业用途进行本地调试或修改（不得向任何第三方分发）。
+
+3. 严禁行为（严禁倒卖、严禁商用、严禁第三方二次发布）
+   未经作者事先书面授权，任何人或组织严禁从事以下行为：
+   (a) 严禁商业使用与倒卖：禁止任何形式的售卖、倒卖、付费打包、收费代装、付费进群
+       获取、引流收费、广告变现或商业集成（包括但不限于淘宝、闲鱼、拼多多、小红书、
+       微店、第三方资源站或商业分发渠道）；
+   (b) 严禁第三方二次发布与搬运：禁止将本作品（无论是否修改）重新打包或上传至任何
+       第三方主题站、软件下载站、聚合商店或公开网盘进行分发；
+   (c) 严禁删改版权与防伪声明：禁止删除、隐藏或篡改源码、安装器界面或安装包中属于
+       Tommy-hang 的版权声明、官方免费提示及唯一发布渠道标识，禁止冒用「灵曜 /
+       Auralith」品牌或作者名义进行宣传。
+
+4. 违约终止与维权保留
+   任何违反第 3 条的行为将自动且立即终止您在本协议下的全部使用许可。作者保留采取
+   平台投诉下架（DMCA / 版权举报 / 电商平台知识产权维权）及追究法律责任的全部权利。
+
+5. 免责声明
+   本作品按“现状（AS IS）”提供，不附带任何明示或暗示的担保；作者不对因使用本作品
+   产生的任何直接或间接损失承担责任。
+
+For commercial licensing or official inquiries, contact Tommy-hang via:
+https://github.com/Tommy-hang/auralith-t3

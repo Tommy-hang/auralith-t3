@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    name: Verify Auralith Themes & IP Integrity (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build themes & verify T3 Code schema + IP integrity
+        run: |
+          npm run build:themes
+          npm run verify
+
+      - name: Hygiene check (no leaked local user paths)
+        shell: bash
+        run: |
+          if git grep -En '([A-Za-z]:\\Users\\|/Users/[A-Za-z0-9._-]+/)' -- ':!.github/workflows/ci.yml'; then
+            echo "ERROR: Hardcoded local user path detected in tracked files."
+            exit 1
+          fi
+
+      - name: Compile & smoke-test Windows GUI installer
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          npm run build:installer
+          $tmp = Join-Path $env:TEMP ("al-ci-" + [guid]::NewGuid().ToString("N"))
+          $exe = Join-Path (Get-Location) "dist\auralith-t3-installer.exe"
+          Start-Process -FilePath $exe -ArgumentList "/silent","/dir=$tmp" -Wait
+          $installed = (Get-ChildItem $tmp | Measure-Object).Count
+          if ($installed -lt 12) { throw "Expected >= 12 installed files, got $installed" }
+          Start-Process -FilePath $exe -ArgumentList "/silent","/uninstall","/dir=$tmp" -Wait
+          $remaining = (Get-ChildItem $tmp | Measure-Object).Count
+          Remove-Item -Recurse -Force $tmp
+          if ($remaining -ne 0) { throw "Expected 0 remaining files after uninstall, got $remaining" }
+          Write-Host "Windows installer smoke test passed (Installed=$installed, Remaining=$remaining)."
